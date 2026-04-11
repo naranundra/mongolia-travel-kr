@@ -1,0 +1,147 @@
+{
+  "HomePage": {
+    "navHome": "홈",
+    "navAbout": "소개",
+    "navPackages": "여행 코스",
+    "navContact": "문의하기",
+    "title1": "특별한",
+    "title2": "몽골 여행",
+    "title3": "을 시작하세요",
+    "subtitle": "한국인을 위한 몽골 여행 가이드. 광활한 초원, 사막, 유목 문화를 한 번에 경험해보세요.",
+    "locationLabel": "여행지",
+    "locationValue": "울란바토르, 몽골",
+    "dateLabel": "날짜",
+    "dateValue": "2026.06.15",
+    "budgetLabel": "예산",
+    "budgetValue": "$500 - $1500",
+    "whyTitle": "왜 우리를 선택해야 할까요?",
+    "whySubtitle": "당신의 여행을 함께 준비합니다"
+  },
+  "Language": {
+    "ko": "KO",
+    "mn": "MN"
+  },
+  "WhyChooseUs": {
+    "imageAlt": "Travel preview",
+    "floatingTitle": "전문적인",
+    "floatingSubtitle": "투어 가이드",
+    "eyebrow": "왜 우리를 선택해야 할까요?",
+    "titleLine1": "당신의 여행을",
+    "titleLine2": "함께 준비합니다",
+    "items": {
+      "0": {
+        "title": "합리적인 가격 안내",
+        "description": "몽골 여행 상품과 정보를 더 쉽고 신뢰할 수 있게 비교하고 선택할 수 있습니다."
+      },
+      "1": {
+        "title": "간편한 여행 준비",
+        "description": "여행 기간, 코스, 예산 등을 한눈에 보고 나에게 맞는 일정을 쉽게 계획해보세요."
+      },
+      "2": {
+        "title": "추천 여행지 큐레이션",
+        "description": "한국 여행자에게 매력적인 몽골 여행지를 한곳에서 편하게 확인할 수 있습니다."
+      }
+    }
+  },
+  "PopularDestinations": {
+    "eyebrow": "인기 여행지",
+    "titleLine1": "몽골의 인기",
+    "titleHighlight": "여행지",
+    "perPerson": "1인 기준",
+    "items": {
+      "0": {
+        "imageAlt": "Terelj National Park",
+        "rating": "4.8",
+        "title": "테를지 국립공원",
+        "price": "₩890,000",
+        "duration": "3일",
+        "group": "2명 이상",
+        "location": "몽골"
+      },
+      "1": {
+        "imageAlt": "Gobi Desert",
+        "rating": "4.9",
+        "title": "고비 사막",
+        "price": "₩1,290,000",
+        "duration": "5일",
+        "group": "4명 이상",
+        "location": "몽골"
+      },
+      "2": {
+        "imageAlt": "Khuvsgul Lake",
+        "rating": "4.7",
+        "title": "홉스골 호수",
+        "price": "₩1,150,000",
+        "duration": "4일",
+        "group": "2명 이상",
+        "location": "몽골"
+      }
+    }
+},
+  "AboutSection": {
+    "eyebrow": "왜 몽골 여행인가요?",
+    "titleLine1": "몽골에서만 느낄 수 있는",
+    "titleLine2": "특별한 여행을 만나보세요",
+    "description": "광활한 초원, 유목민 문화, 사막과 호수까지. 몽골은 일상에서 벗어나 새로운 풍경과 경험을 원하는 여행자에게 특별한 목적지입니다.",
+    "button": "더 알아보기",
+    "imageAlt": "Mongolia travel experience",
+    "stats": {
+      "0": {
+        "value": "10+",
+        "labelLine1": "년 이상의",
+        "labelLine2": "여행 정보 경험"
+      },
+      "1": {
+        "value": "320+",
+        "labelLine1": "다양한",
+        "labelLine2": "여행 콘텐츠"
+      },
+      "2": {
+        "value": "67+",
+        "labelLine1": "만족한",
+        "labelLine2": "여행자 후기"
+      }
+    }
+  },
+  "TestimonialsSection": {
+    "eyebrow": "여행자 후기",
+    "title": "고객들의 여행 이야기",
+    "imageAlt": "몽골 여행을 즐기는 여행자",
+    "name": "박지민",
+    "role": "몽골 여행 경험자",
+    "quote": "처음에는 몽골 여행이 낯설고 준비하기 어렵게 느껴졌지만, 필요한 정보를 한곳에서 확인할 수 있어서 훨씬 편하게 일정을 짤 수 있었습니다. 자연 풍경도 기대 이상이었고, 여행 전체가 정말 특별한 경험이었어요."
+  },
+  "FooterSection": {
+    "newsletterTitleLine1": "최신 몽골 여행 소식을",
+    "newsletterTitleLine2": "가장 먼저 받아보세요",
+    "newsletterDescription": "몽골 여행 팁, 추천 코스, 새로운 여행 정보와 소식을 이메일로 받아보세요.",
+    "emailPlaceholder": "이메일을 입력하세요",
+    "subscribeButton": "구독하기",
+    "brandDescription": "한국인을 위한 몽골 여행 정보와 추천 코스를 쉽고 편하게 확인할 수 있는 여행 가이드 플랫폼입니다.",
+    "servicesTitle": "서비스",
+    "services": {
+      "0": "회사 소개",
+      "1": "여행 코스",
+      "2": "여행 가이드",
+      "3": "문의하기",
+      "4": "개인정보처리방침"
+    },
+    "galleryTitle": "갤러리",
+    "galleryAlt": {
+      "0": "몽골 여행 갤러리 1",
+      "1": "몽골 여행 갤러리 2",
+      "2": "몽골 여행 갤러리 3",
+      "3": "몽골 여행 갤러리 4",
+      "4": "몽골 여행 갤러리 5",
+      "5": "몽골 여행 갤러리 6"
+    },
+    "contactTitle": "연락처",
+    "contact": {
+      "address": "Seoul, South Korea",
+      "phone": "+82 10-1234-5678",
+      "email": "hello@mongoliatravel.com"
+    },
+    "copyright": "AdventureTrip to Mongolia © 2026 all rights reserved"
+  }
+
+}
